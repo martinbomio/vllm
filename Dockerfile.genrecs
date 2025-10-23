@@ -1,0 +1,7 @@
+FROM gcr.io/foundation-models/vllm-proflic-fm-vec-model_v0.10.1.1:20251001143754-f0f10160
+
+
+WORKDIR /workspace/vllm
+COPY . .
+
+RUN VLLM_USE_PRECOMPILED=1 uv pip install -e . --system
